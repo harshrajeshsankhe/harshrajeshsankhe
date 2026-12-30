@@ -45,3 +45,6 @@ I build data and AI solutions and turn them into measurable results.
 🧩 [Daily DSA solutions in C++](https://github.com/harshrajeshsankhe/leetcode-daily)
 
 **Open to** Data Analyst, BI, AI/ML and Software Engineering roles, internships, research and startup opportunities.
+## Contribution Activity
+
+![GitHub Snake](https://raw.githubusercontent.com/harshrajeshsankhe/harshrajeshsankhe/output/github-snake.svg)
